@@ -138,15 +138,15 @@ namespace EduZone.Controllers
         {
             if (role=="Admin")
             {
-                return RedirectToAction("dashboard", "Admin");
+                return RedirectToAction("Timeline", "Timeline");
             }
             else if(role == "Student")
             {
-                return RedirectToAction("dashboard", "Student");
+                return RedirectToAction("Timeline", "Timeline");
             }
             else if(role == "Educator")
             {
-                return RedirectToAction("dashboard", "Educator");
+                return RedirectToAction("Timeline", "Timeline");
             }
             else
             {
